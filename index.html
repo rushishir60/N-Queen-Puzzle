@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>N-Queen Puzzle</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>♕ N-Queen Puzzle ♕</h1>
+
+  <div class="controls">
+    <label for="boardSize">Board Size (N): </label>
+    <input type="number" id="boardSize" value="8" min="4" max="12">
+    <button onclick="generateBoard()">Generate Board</button>
+    <button onclick="solveNQueen()">Solve Automatically</button>
+    <button onclick="resetBoard()">Reset</button>
+  </div>
+
+  <div id="chessboard" class="board"></div>
+
+  <p id="status"></p>
+
+  <script src="script.js"></script>
+</body>
+</html>
